@@ -1,0 +1,130 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Data Files (Large)
+# Keep structure but ignore actual data files
+data/*.dat
+data/*.csv
+data/raw/*.dat
+data/raw/*.csv
+data/processed/*.csv
+atusact_0323.dat
+atusresp_0323.dat
+atuscps-0323/
+atuscps-0323 /
+
+# Exception: Keep small reference files
+!data/raw/county_trump_votes_2020.csv
+!data/raw/county_trump_2024.csv
+!data/raw/county_election_2024.csv
+
+# Output Files (Can be regenerated)
+output/figures/*.png
+output/figures/*.jpg
+output/figures/*.pdf
+output/tables/*.csv
+output/tables/*.txt
+
+# Exception: Keep key visualizations for README
+!output/figures/aggregate_trump_vs_biden.png
+!output/figures/comparison_2020_vs_2024_elections.png
+!output/figures/income_parent_matrix_heatmap.png
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Sensitive information
+.env
+.env.local
+credentials.json
+secrets/
+
+# Documentation build
+docs/_build/
+site/
+
+# Coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Large downloads
+*.zip
+*.tar.gz
+*.7z
+
+# Exception: Keep requirements
+!requirements.txt
